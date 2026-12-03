@@ -1,0 +1,24 @@
+./vendor/bin/sail npm install
+
+./vendor/bin/sail npm run dev
+
+composer require livewire/livewire
+
+# iniciar => cria o resources/views/layouts/app.blade.php
+php artisan livewire:layout
+
+php artisan livewire
+
+php artisan make:livewire pages::post.create
+
+# configuraçao do livewire
+php artisan livewire:publish --config
+
+Inline component => tem que colocar o extends Component do use Livewire
+php artisan make:class Livewire/InlineComponent
+
+Stubes => melhorar os modelos do vscode
+php artisan livewire:stubs
+
+View e Class Livewire
+php artisan livewire:make PropertiesComponent --class
